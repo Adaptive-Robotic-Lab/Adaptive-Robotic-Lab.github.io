@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Adaptive Robotic and Machine Lab - University of Alberta</title>
+  <meta name="description" content="A University of Alberta research group in machine learning and robotics, building embodied AI agents with LLMs, VLMs, reinforcement learning, and skill libraries.">
+  <link rel="canonical" href="https://adaptive-robotic-lab.github.io/">
+  <meta property="og:title" content="Adaptive Robotic and Machine Lab">
+  <meta property="og:description" content="Machine learning and robotics research at the University of Alberta.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://adaptive-robotic-lab.github.io/">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600;700&display=swap">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <nav aria-label="Main">
+      <a href="#home">Home</a>
+      <a href="#research">Research</a>
+      <a href="#publications">Publications</a>
+      <a href="#projects">Projects</a>
+      <a href="#team">Team</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section id="home" class="hero">
+      <svg class="arm" viewBox="0 0 400 400" aria-hidden="true">
+        <path class="reach" d="M60 210A190 190 0 0 1 330 95"/>
+        <path d="M90 350h140M160 350v-50M160 300 120 180 255 110 315 165"/>
+        <path d="m315 165-6 32 18 14M315 165l32 4 10 20"/>
+        <circle cx="160" cy="300" r="17"/><circle cx="120" cy="180" r="15"/>
+        <circle cx="255" cy="110" r="13"/><circle cx="315" cy="165" r="9"/>
+      </svg>
+      <div class="hero-text">
+        <p class="welcome">Welcome to</p>
+        <h1>Adaptive Robotic <span>and Machine Lab</span></h1>
+        <p class="affiliation">at the University of Alberta's Department of Computing Science</p>
+        <a class="button" href="https://github.com/Adaptive-Robotic-Lab">GitHub</a>
+      </div>
+    </section>
+
+    <section id="about" class="row">
+      <h2>About Our Lab</h2>
+      <div>
+        <p class="lead">We are a research group in machine learning and robotics, exploring how intelligent systems can learn, plan, and adapt through language, perception, and interaction. Our mission is to build embodied AI agents capable of reasoning and acting in dynamic environments through multimodal understanding and reinforcement learning.</p>
+        <ul class="tags">
+          <li>LLMs / VLMs / VLAs</li>
+          <li>Reinforcement Learning</li>
+          <li>Skill Libraries</li>
+          <li>Embodied AI</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="research" class="row">
+      <h2>Research</h2>
+      <div class="stack">
+        <article class="card">
+          <h3>LLM-Driven Reward Design</h3>
+          <p>Using large language models to shape and explain RL rewards, enabling systems to adapt to faults and dynamic environmental changes.</p>
+        </article>
+        <article class="card">
+          <h3>Multi-Agent LLM Systems</h3>
+          <p>Enabling cooperation, communication, and planning among autonomous agents.</p>
+        </article>
+        <article class="card">
+          <h3>Language-Conditioned Robot Policies</h3>
+          <p>Grounding robot control in natural language instructions.</p>
+        </article>
+        <article class="card">
+          <h3>Spatial Intelligence in VLMs and LLMs</h3>
+          <p>Improving spatial reasoning and perception for embodied tasks.</p>
+        </article>
+        <article class="card">
+          <h3>LLM-Based Planning and Skill Composition</h3>
+          <p>Integrating symbolic and learned reasoning through skill libraries.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- To add a paper or project, copy an <article class="work"> block. -->
+    <section id="publications" class="row">
+      <h2>Publications</h2>
+      <div class="stack">
+        <article class="work">
+          <h3>Adaptive Iterative Feedback Prompting for Obstacle-Aware Path Planning via LLMs</h3>
+          <p class="venue">AAAI 2025 Workshop LM4Planning</p>
+          <p class="authors">Masoud Jafaripour, Shadan Golestan, Shotaro Miwa, Yoshihiro Mitsuka, Osmar R. Zaiane</p>
+          <p>An LLM generates partial trajectories, checks them for collisions, and refines them with receding-horizon planning.</p>
+          <p class="links">
+            <a href="https://openreview.net/pdf?id=M4rLudFbT2">Paper</a>
+            <a href="https://github.com/Adaptive-Robotic-Lab/AIFP">Code</a>
+          </p>
+        </article>
+        <article class="work">
+          <h3>Explainability of Deep Reinforcement Learning Algorithms in Robotic Domains by Using Layer-wise Relevance Propagation</h3>
+          <p class="venue">Engineering Applications of Artificial Intelligence, 2024</p>
+          <p class="authors">Mehran Taghian, Shotaro Miwa, Yoshihiro Mitsuka, Johannes Günther, Shadan Golestan, Osmar Zaiane</p>
+          <p>Represents robots as graphs and uses relevance propagation to explain what learned control policies attend to.</p>
+          <p class="links">
+            <a href="https://doi.org/10.1016/j.engappai.2024.109131">Paper</a>
+            <a href="https://github.com/Adaptive-Robotic-Lab/SAC_GCN">Code</a>
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <section id="projects" class="row">
+      <h2>Projects</h2>
+      <div class="stack">
+        <article class="work">
+          <h3>Spatial Reasoning in VLMs</h3>
+          <p>Testing chain-of-thought and visualization-of-thought prompting to improve how vision-language models reason about maze navigation.</p>
+          <p class="links"><a href="https://github.com/Adaptive-Robotic-Lab/Spatial_Reasoning_VLMs">Code</a></p>
+        </article>
+        <article class="work">
+          <h3>VLM-VQA Embodied Control</h3>
+          <p>Using visual question answering to perceive a tabletop scene and control a robot in MuJoCo simulation.</p>
+          <p class="links"><a href="https://github.com/Adaptive-Robotic-Lab/VLM-VQA-Embodied-Control">Code</a></p>
+        </article>
+      </div>
+    </section>
+
+    <!-- To add a member, copy an <article class="card"> block. -->
+    <section id="team" class="row">
+      <h2>Team</h2>
+      <div class="stack">
+        <article class="card">
+          <p class="role">Supervisor</p>
+          <h3>Prof. Osmar Zaïane</h3>
+          <p>Department of Computing Science, University of Alberta</p>
+          <p class="links"><a href="https://webdocs.cs.ualberta.ca/~zaiane/">Website</a></p>
+        </article>
+        <article class="card">
+          <p class="role">Researcher</p>
+          <h3>Masoud Jafaripour</h3>
+          <p>Computing Science, University of Alberta</p>
+          <p class="links">
+            <a href="https://masoudjafaripour.github.io/">Website</a>
+            <a href="https://github.com/Masoudjafaripour">GitHub</a>
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <section id="contact" class="row">
+      <h2>Contact</h2>
+      <div>
+        <p class="lead">Department of Computing Science<br>University of Alberta, Canada</p>
+        <p class="links"><a href="https://github.com/Adaptive-Robotic-Lab">GitHub</a></p>
+        <!-- Lab email: <a href="mailto:ADDRESS">Email</a> -->
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <strong>Adaptive Robotic and Machine Lab</strong>
+    <p>Teaching machines not just to think, but to understand, imagine, and act.</p>
+  </footer>
+</body>
+</html>
