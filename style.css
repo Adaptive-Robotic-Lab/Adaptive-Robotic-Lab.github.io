@@ -68,6 +68,8 @@ h2::after {
 }
 .lead { font-size: clamp(1.1rem, 1.7vw, 1.4rem); }
 .stack { display: grid; gap: 1.5rem; }
+.team { grid-template-columns: 1fr 1fr; }
+.team .card:first-child { grid-column: 1 / -1; }
 h3 { font-size: 1.25rem; margin-bottom: .5rem; }
 
 .card, .work { border: 1px solid var(--line); transition: box-shadow .3s, background .3s; }
@@ -99,6 +101,7 @@ footer strong { color: var(--ink); font-size: 1.25rem; }
   nav { gap: .1rem 1.1rem; padding: .6rem; font-size: .85rem; }
   html { scroll-padding-top: 4rem; }
   .hero { min-height: 34rem; }
+  .team { grid-template-columns: 1fr; }
 }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
